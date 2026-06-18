@@ -1,16 +1,43 @@
 ## Hi there 👋
+# Hi there, I'm Tatiana! 👋
 
-<!--
-**tatianaquintela/tatianaquintela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+IT Professional focused on Cloud Computing | Azure | Microsoft 365 | Linux | Building skills in AWS, Terraform & Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about technology, continuous learning, and infrastructure modernization.
+
+## Technologies
+
+- Microsoft Azure
+- Microsoft 365
+- Linux
+- PowerShell
+- Git & GitHub
+
+## Currently Learning
+
+- AWS
+- Terraform
+- Docker
+- Zabbix
+- Grafana
+- Infrastructure as Code (IaC)
+
+## Current Learning Journey
+
+- AZ-104 Microsoft Azure Administrator
+- AWS Academy Cloud Foundations
+- Docker Fundamentals
+- Terraform Fundamentals
+- Zabbix Monitoring
+- Grafana Dashboards & Visualization
+
+## Connect with Me
+
+💼 LinkedIn
+
+🌐 Medium: https://tatianaquintela.medium.com
+
+☁️ Always learning. Always building.
+
