@@ -35,7 +35,7 @@ I'm passionate about technology, continuous learning, and infrastructure moderni
 
 ## Connect with Me
 
-💼 LinkedIn
+💼 LinkedIn: https://www.linkedin.com/in/tatiana-quintela
 
 🌐 Medium: https://tatianaquintela.medium.com
 
